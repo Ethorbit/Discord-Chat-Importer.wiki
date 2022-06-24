@@ -47,3 +47,5 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
    </details>
 
 * Inside the Discord server, type: `!importer import <url> #channel`
+
+   For more info, see [Commands](https://github.com/Ethorbit/Discord-Chat-Importer/wiki/Commands)
