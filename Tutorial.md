@@ -43,7 +43,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
       <summary>Dropbox</summary>
       If you upload a file to dropbox, there will be a "Copy Link" button. Simply add <code>&raw=1</code> to the end.
 
-      https://www.dropbox.com/s/c5rvnig3pzeackp/Ethorbit%27s%20server%20-%20Text%20Channels%20-%20fkin-general%20%5B892291310927622204%5D.json?dl=0&raw=1
+      https://www.dropbox.com/s/c5rvkp/Ethorbit%27s%20server62220422552%5D.json?dl=0&raw=1
    </details>
 
 * Inside the Discord server, type: `!importer import <url> #channel`
