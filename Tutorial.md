@@ -50,4 +50,4 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
  ![Import Preview](https://i.imgur.com/SZ1bOq9.png)
 
-For more info, see [Commands](https://github.com/Ethorbit/Discord-Chat-Importer/wiki/Commands)
+For more info, see: [Commands](https://github.com/Ethorbit/Discord-Chat-Importer/wiki/Commands)
