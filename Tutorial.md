@@ -32,11 +32,9 @@
 * Under Scopes, check `Bot`
 * Under Bot Permissions, check `Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History`
 
-![Bot Permissions](https://i.imgur.com/ZQC25z9.png)
-
 * Copy the URL generated under Scopes and paste it into your browser
 
-![Copy URL](https://i.imgur.com/RtXuz7z.png)
+![Copy URL](https://i.imgur.com/S05HpmX.png)
 
 * Select the server you want the bot in
 
