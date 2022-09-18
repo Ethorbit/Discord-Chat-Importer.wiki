@@ -21,7 +21,7 @@
 
 ![Copy token](https://i.imgur.com/12JlXQh.png)
 
-* Click `Enable Message Intent` so it can read messages.
+* Turn on `Message Content Intent` so it can read messages.
 
 ![Enable Message Intent](https://i.imgur.com/eNvXiTy.png)
 
