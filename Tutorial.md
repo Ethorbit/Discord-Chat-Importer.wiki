@@ -8,14 +8,36 @@
 ## 2. Create the bot
 * Go to: https://discord.com/developers/applications
 * Click "New Application" on the top-right.
+
+![New Application](https://i.imgur.com/OwQ5ppC.png)
+
 * Give it a name and press `Create`
 * On the left panel, click `Bot`
+
+![Bot tab](https://i.imgur.com/g15HXdT.png)
+
 * Click `Add Bot`
 * Copy the Token, you'll need this for later steps. (If you don't see a token, click "Reset")
+
+![Copy token](https://i.imgur.com/12JlXQh.png)
+
+* Click `Enable Message Intent` so it can read messages.
+
+![Enable Message Intent](https://i.imgur.com/eNvXiTy.png)
+
 * On the left panel again, click 'URL Generator' under `OAuth2`
+
+![URL generator](https://i.imgur.com/Rn5sLNN.png)
+
 * Under Scopes, check `Bot`
 * Under Bot Permissions, check `Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History`
+
+![Bot Permissions](https://i.imgur.com/ZQC25z9.png)
+
 * Copy the URL generated under Scopes and paste it into your browser
+
+![Copy URL](https://i.imgur.com/RtXuz7z.png)
+
 * Select the server you want the bot in
 
 **WARNING:** DO NOT try to use the bot in multiple servers at once as it was designed to only support 1. Create more bots if you have to.
