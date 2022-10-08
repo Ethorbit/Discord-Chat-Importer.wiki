@@ -66,7 +66,10 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
       https://www.dropbox.com/s/c5rvkp/Ethorbit%27s%20server62220422552%5D.json?dl=0&raw=1
    </details>
 
-* Inside the Discord server, type: `!importer import <url> #channel`
+* Inside the Discord server, type: `!importer import (replace with url) #channel` 
+
+If this doesn't work, you can [get the channel ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) and use that instead of the name: `!importer import (replace with url) <#channel id here>`
+
 
  ![Import Preview](https://i.imgur.com/SZ1bOq9.png)
 
